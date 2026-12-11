@@ -9,6 +9,8 @@
 # 11/12/2026
 
 - Correction d'une erreur 500 lors de la synchronisation d'une lampe sans valeur de luminosité
+- Capteurs : suppression de warnings PHP et des mises à jour de commandes avec une valeur vide lorsque le pont n'envoie pas la donnée
+- Ajout de l'image du TRADFRI Driver 30W
 
 # 22/09/2024
 

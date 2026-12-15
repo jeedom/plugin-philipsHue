@@ -15,8 +15,8 @@
 	"category": "communication",
 	"hasDependency": true,
 	"hasOwnDeamon": true,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/communication/philipsHue/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/communication/philipsHue/",
+	"changelog": "https://doc.jeedom.com/plugins/communication/philipsHue/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/communication/philipsHue/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -34,6 +34,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/communication/philipsHue/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/communication/philipsHue/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/communication/philipsHue/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/communication/philipsHue/beta/#language#/"
 }

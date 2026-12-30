@@ -58,6 +58,7 @@
     "Correction d'un soucis sur la decouverte des scenes sur le 2eme pont Hue": "Fixed an issue with scene discovery on the second Hue bridge",
     "Correction d'un warning sur lors du démarrage du demon": "Fixed a warning that occurred when starting the daemon",
     "Correction d'une erreur 500 lors de la synchronisation d'une lampe sans valeur de luminosité": "Fixed a 500 error that occurred when synchronizing a light without a brightness value",
+    "Correction d'une erreur 500 sous PHP 8 qui empêchait la mise à jour des pièces lorsqu'une lampe renvoyait des coordonnées de couleur invalides": "Fixed a PHP 8 error 500 that prevented rooms from updating when a light returned invalid color coordinates",
     "Correction de adaptive_light en adaptive_lighting": "Corrected \"adaptive_light\" to \"adaptive_lighting\"",
     "Correction de bug": "Bug fix",
     "Correction de bugs": "Bug fixes",

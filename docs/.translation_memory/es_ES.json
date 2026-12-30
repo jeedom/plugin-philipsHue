@@ -58,6 +58,7 @@
     "Correction d'un soucis sur la decouverte des scenes sur le 2eme pont Hue": "Se ha corregido un problema relacionado con la detección de escenas en el segundo puente Hue",
     "Correction d'un warning sur lors du démarrage du demon": "Corrección de un aviso que aparecía al iniciar el demonio",
     "Correction d'une erreur 500 lors de la synchronisation d'une lampe sans valeur de luminosité": "Corrección de un error 500 al sincronizar una lámpara sin valor de luminosidad",
+    "Correction d'une erreur 500 sous PHP 8 qui empêchait la mise à jour des pièces lorsqu'une lampe renvoyait des coordonnées de couleur invalides": "Se ha corregido un error 500 en PHP 8 que impedía la actualización de los elementos cuando una lámpara devolvía coordenadas de color no válidas",
     "Correction de adaptive_light en adaptive_lighting": "Corrección de «adaptive_light» por «adaptive_lighting»",
     "Correction de bug": "Corrección de errores",
     "Correction de bugs": "Corrección de errores",

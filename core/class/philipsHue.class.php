@@ -926,7 +926,7 @@ class philipsHue extends eqLogic {
 			if (isset($data['color_temperature']['mirek'])) {
 				$eqLogic->checkAndUpdateCmd($eqLogic->getCmdByLogicalIdAndServiceId('color_temp_state','light',$data['id']), $data['color_temperature']['mirek']);
 			}
-			if (isset($data['color']['xy']) && $data['color']['xy']['x'] !== '' && $data['color']['xy']['y'] !== '') {
+			if (is_numeric($data['color']['xy']['x'] ?? null) && is_numeric($data['color']['xy']['y'] ?? null) && floatval($data['color']['xy']['y']) > 0) {
 				if (!isset($data['dimming']['brightness'])) {
 					$data['dimming']['brightness'] = floatval($eqLogic->getCache('previous_luminosity'));
 				}
